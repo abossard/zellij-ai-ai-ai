@@ -1,0 +1,11 @@
+// Replace the plugin path before copying this block into ~/.config/zellij/config.kdl.
+keybinds {
+    normal {
+        bind "Ctrl g" {
+            LaunchOrFocusPlugin "file:/ABSOLUTE/PATH/TO/target/wasm32-wasip1/debug/zellij_ai_panel.wasm" {
+                floating true
+                move_to_focused_tab true
+            }
+        }
+    }
+}

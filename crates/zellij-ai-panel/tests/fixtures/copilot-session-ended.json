@@ -1,0 +1,8 @@
+{
+  "source": "copilot",
+  "eventName": "SessionEnded",
+  "workspace": "main",
+  "cwd": "/repo/copilot",
+  "pane_id": 52,
+  "command": ["gh", "copilot", "chat"]
+}

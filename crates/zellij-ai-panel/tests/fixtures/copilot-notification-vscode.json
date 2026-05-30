@@ -1,0 +1,10 @@
+{
+  "source": "copilot",
+  "event_name": "notification",
+  "pane_id": 53,
+  "workspace": "docs",
+  "cwd": "/repo/docs",
+  "message": "Need your approval to continue",
+  "restorable": false,
+  "command": ["gh", "copilot", "agent"]
+}

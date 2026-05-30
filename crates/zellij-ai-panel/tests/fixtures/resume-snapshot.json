@@ -1,0 +1,27 @@
+{
+  "zellij_session": "workspace-main",
+  "sessions": [
+    {
+      "pane_id": 90,
+      "workspace": "main",
+      "cwd": "/repo/claude",
+      "agent": "Claude",
+      "status": "Active",
+      "is_restorable": true,
+      "command": ["claude", "code"],
+      "prompt": null,
+      "last_error": null
+    },
+    {
+      "pane_id": 91,
+      "workspace": "docs",
+      "cwd": "/repo/docs",
+      "agent": "Copilot",
+      "status": "Inactive",
+      "is_restorable": false,
+      "command": ["gh", "copilot", "chat"],
+      "prompt": null,
+      "last_error": null
+    }
+  ]
+}

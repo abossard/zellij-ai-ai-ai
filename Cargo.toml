@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/zellij-ai-panel"]
+resolver = "2"

@@ -1,0 +1,10 @@
+{
+  "source": "claude",
+  "event": "user-input-required",
+  "pane_id": 41,
+  "workspace": "main",
+  "cwd": "/repo/claude",
+  "prompt": "Approve migration?",
+  "restorable": true,
+  "command": ["claude", "code"]
+}

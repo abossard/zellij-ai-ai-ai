@@ -1,0 +1,10 @@
+{
+  "source": "copilot",
+  "eventName": "permissionRequest",
+  "paneId": 52,
+  "workspace": "ops",
+  "cwd": "/repo/copilot",
+  "question": "Allow gh api access?",
+  "restorable": true,
+  "command": ["gh", "copilot", "chat"]
+}

@@ -1,0 +1,5 @@
+layout {
+    tab name="ai-workspace" focus=true {
+        pane name="workspace" focus=true
+    }
+}
