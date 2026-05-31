@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zellij CLI"
+  short_description: "Zellij workspace orchestration: targeting strategy, screen I/O patterns, safety rules, and composition workflows. Use `--help` for syntax; this skill teaches strategy."
+  default_prompt: "Use this skill to orchestrate zellij terminal workspaces. It teaches the mental model (sessions > tabs > panes), targeting strategy (env vars first, discovery second), screen reading patterns (dump-screen vs subscribe), input writing selection (write-chars vs send-keys vs paste), safety boundaries, and composition workflows. For exact command syntax, run `zellij action <command> --help`."
